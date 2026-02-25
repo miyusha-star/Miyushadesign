@@ -1,13 +1,12 @@
 import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, GraduationCap, Award, Code, Palette, Globe, Server, Layout, Users, FolderOpen } from 'lucide-react';
-import profileImage from 'figma:asset/40d84b542113d4c23dd5d3d55f194de25be76aba.png';
-import heroImage from 'figma:asset/5142fcef37eb3955fc09197827d03e6167803116.png';
-import projectImage1 from 'figma:asset/8a7c9e5d4b3f2a1c6e8d9f0b1a2c3d4e5f6a7b8c.png';
-import projectImage2 from 'figma:asset/5b1aa827ee65a2f6aba4bde89f864cc34439143b.png';
-import newProjectImage from 'figma:asset/9dd5ea06e3f9cb6fa677bd1f707f288a13fb9eb2.png';
-import meetMiyuImage from 'figma:asset/1e1569726054f95c7e5ac8e7cbd7d75468d95d95.png';
-import vfitterLogo from 'figma:asset/65e1b8da89bdf0a3a690567fc95c47f777cf2601.png';
-import artaLogo from 'figma:asset/c62440cc49608cd2dc73ccd33e514eb6d8e7d101.png';
-import artaImage from 'figma:asset/506d2e945f836d0d400b7a77a07093ec38e59887.png';
+
+// Images from public/assets/
+const profileImage = '/assets/profile.png';
+const heroImage = '/assets/hero.svg';
+const projectImage2 = '/assets/project.svg';
+const meetMiyuImage = '/assets/meet-miyu.svg';
+const vfitterLogo = '/assets/vfitter-logo.svg';
+const artaImage = '/assets/arta-logo.svg';
 import { useEffect } from 'react';
 
 export default function App() {
