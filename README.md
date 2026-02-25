@@ -1,1 +1,11 @@
-# repo-template
+
+  # Resume Builder
+
+  This is a code bundle for Resume Builder. The original project is available at https://www.figma.com/design/p6VQbw4mHDx7ihoVIj0npL/Resume-Builder.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
