@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, GraduationCap, Award, Code, Palette, Globe, Server, Layout, Users, FolderOpen } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, GraduationCap, Award, Code, Palette, Globe, Server, Layout, Users, FolderOpen, Sparkles, Lightbulb } from 'lucide-react';
 
 // Images from public/assets/
 const profileImage = '/assets/profile.png';
@@ -439,52 +439,55 @@ export default function App() {
             </section>
 
             {/* Key Strengths */}
-            <section>
-              <div className="flex items-center gap-3 mb-5">
-                <div className="bg-slate-800 p-3 rounded-lg">
-                  <Award className="w-6 h-6 text-white" />
+            <section className="relative">
+              <div className="flex items-center gap-3 mb-6">
+                <div className="bg-gradient-to-br from-slate-800 to-slate-700 p-3 rounded-xl shadow-lg">
+                  <Sparkles className="w-6 h-6 text-amber-300" />
                 </div>
-                <h2 className="text-2xl font-semibold text-slate-900">Key Strengths</h2>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Key Strengths</h2>
+                  <p className="text-slate-500 text-sm mt-0.5">What I bring to every project</p>
+                </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg border border-slate-200">
-                  <div className="bg-slate-700 p-2 rounded mt-1">
-                    <div className="w-3 h-3 bg-white rounded-sm"></div>
+                <div className="group flex items-start gap-4 p-5 rounded-xl border-2 border-slate-200 bg-gradient-to-br from-slate-50 to-white hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/10 transition-all duration-300">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors">
+                    <Code className="w-6 h-6 text-blue-600" />
                   </div>
                   <div>
-                    <h4 className="text-base font-semibold text-slate-900 mb-1">Full-Stack Capability</h4>
-                    <p className="text-slate-600 text-sm">Able to work across frontend and backend technologies.</p>
+                    <h4 className="text-base font-bold text-slate-900 mb-1 group-hover:text-blue-700 transition-colors">Full-Stack Capability</h4>
+                    <p className="text-slate-600 text-sm leading-relaxed">Able to work across frontend and backend technologies.</p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg border border-slate-200">
-                  <div className="bg-slate-700 p-2 rounded mt-1">
-                    <div className="w-3 h-3 bg-white rounded-sm"></div>
+                <div className="group flex items-start gap-4 p-5 rounded-xl border-2 border-slate-200 bg-gradient-to-br from-slate-50 to-white hover:border-violet-400 hover:shadow-lg hover:shadow-violet-500/10 transition-all duration-300">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-violet-500/10 flex items-center justify-center group-hover:bg-violet-500/20 transition-colors">
+                    <Palette className="w-6 h-6 text-violet-600" />
                   </div>
                   <div>
-                    <h4 className="text-base font-semibold text-slate-900 mb-1">Design-Focused Development</h4>
-                    <p className="text-slate-600 text-sm">Create visually appealing and user-centered solutions.</p>
+                    <h4 className="text-base font-bold text-slate-900 mb-1 group-hover:text-violet-700 transition-colors">Design-Focused Development</h4>
+                    <p className="text-slate-600 text-sm leading-relaxed">Create visually appealing and user-centered solutions.</p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg border border-slate-200">
-                  <div className="bg-slate-700 p-2 rounded mt-1">
-                    <div className="w-3 h-3 bg-white rounded-sm"></div>
+                <div className="group flex items-start gap-4 p-5 rounded-xl border-2 border-slate-200 bg-gradient-to-br from-slate-50 to-white hover:border-emerald-400 hover:shadow-lg hover:shadow-emerald-500/10 transition-all duration-300">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/20 transition-colors">
+                    <Globe className="w-6 h-6 text-emerald-600" />
                   </div>
                   <div>
-                    <h4 className="text-base font-semibold text-slate-900 mb-1">Modern Web Technologies</h4>
-                    <p className="text-slate-600 text-sm">Up-to-date with current tools and frameworks.</p>
+                    <h4 className="text-base font-bold text-slate-900 mb-1 group-hover:text-emerald-700 transition-colors">Modern Web Technologies</h4>
+                    <p className="text-slate-600 text-sm leading-relaxed">Up-to-date with current tools and frameworks.</p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 p-4 bg-slate-50 rounded-lg border border-slate-200">
-                  <div className="bg-slate-700 p-2 rounded mt-1">
-                    <div className="w-3 h-3 bg-white rounded-sm"></div>
+                <div className="group flex items-start gap-4 p-5 rounded-xl border-2 border-slate-200 bg-gradient-to-br from-slate-50 to-white hover:border-amber-400 hover:shadow-lg hover:shadow-amber-500/10 transition-all duration-300">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center group-hover:bg-amber-500/20 transition-colors">
+                    <Lightbulb className="w-6 h-6 text-amber-600" />
                   </div>
                   <div>
-                    <h4 className="text-base font-semibold text-slate-900 mb-1">Problem Solver</h4>
-                    <p className="text-slate-600 text-sm">Strong analytical thinking to solve complex development challenges.</p>
+                    <h4 className="text-base font-bold text-slate-900 mb-1 group-hover:text-amber-700 transition-colors">Problem Solver</h4>
+                    <p className="text-slate-600 text-sm leading-relaxed">Strong analytical thinking to solve complex development challenges.</p>
                   </div>
                 </div>
               </div>
