@@ -3,10 +3,10 @@ import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, GraduationCap, Award,
 // Images from public/assets/
 const profileImage = '/assets/profile.png';
 const heroImage = '/assets/hero.svg';
-const projectImage2 = '/assets/project.svg';
-const meetMiyuImage = '/assets/meet-miyu.svg';
-const vfitterLogo = '/assets/vfitter-logo.svg';
-const artaImage = '/assets/arta-logo.svg';
+const projectImage2 = '/assets/project.png';
+const meetMiyuImage = '/assets/meet-miyu.png';
+const vfitterLogo = '/assets/vfitter-logo.png';
+const artaImage = '/assets/arta-logo.png';
 import { useEffect } from 'react';
 
 export default function App() {
