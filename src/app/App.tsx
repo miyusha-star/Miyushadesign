@@ -383,56 +383,74 @@ export default function App() {
 
             {/* Technical Skills */}
             <section className="mb-10">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="bg-slate-800 p-3 rounded-lg">
-                  <Code className="w-6 h-6 text-white" />
+              <div className="flex items-center gap-3 mb-6">
+                <div className="bg-gradient-to-br from-slate-800 to-slate-700 p-3 rounded-xl shadow-lg">
+                  <Code className="w-6 h-6 text-cyan-300" />
                 </div>
-                <h2 className="text-2xl font-semibold text-slate-900">Technical Skills</h2>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Technical Skills</h2>
+                  <p className="text-slate-500 text-sm mt-0.5">Technologies & tools I work with</p>
+                </div>
               </div>
 
-              <div className="space-y-6">
-                <div className="bg-slate-50 p-6 rounded-lg border border-slate-200">
-                  <h3 className="text-lg font-semibold text-slate-900 mb-4 flex items-center gap-2">
-                    <div className="w-2 h-2 bg-slate-600 rounded-full"></div>
-                    Frontend Development
-                  </h3>
-                  <div className="flex flex-wrap gap-3">
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">HTML5 & CSS3</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">JavaScript</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">React</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">TypeScript</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Tailwind CSS</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Responsive Design</span>
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                {/* Frontend */}
+                <div className="group relative overflow-hidden rounded-2xl border-2 border-slate-200 bg-gradient-to-b from-blue-50/80 to-white p-6 hover:border-blue-300 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300">
+                  <div className="absolute top-0 right-0 w-24 h-24 bg-blue-400/10 rounded-bl-full" aria-hidden />
+                  <div className="relative">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-11 h-11 rounded-xl bg-blue-500/15 flex items-center justify-center group-hover:bg-blue-500/25 transition-colors">
+                        <Layout className="w-5 h-5 text-blue-600" />
+                      </div>
+                      <h3 className="text-lg font-bold text-slate-900">Frontend</h3>
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {['HTML5 & CSS3', 'JavaScript', 'React', 'TypeScript', 'Tailwind CSS', 'Responsive Design'].map((skill) => (
+                        <span key={skill} className="px-3 py-1.5 rounded-lg bg-white/90 text-slate-700 text-sm font-medium border border-blue-200/60 shadow-sm hover:border-blue-400 hover:bg-blue-50/50 transition-colors">
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
-                <div className="bg-slate-50 p-6 rounded-lg border border-slate-200">
-                  <h3 className="text-lg font-semibold text-slate-900 mb-4 flex items-center gap-2">
-                    <div className="w-2 h-2 bg-slate-600 rounded-full"></div>
-                    Backend Development
-                  </h3>
-                  <div className="flex flex-wrap gap-3">
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Node.js</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Express</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Python</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">REST APIs</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">MongoDB</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">SQL</span>
+                {/* Backend */}
+                <div className="group relative overflow-hidden rounded-2xl border-2 border-slate-200 bg-gradient-to-b from-emerald-50/80 to-white p-6 hover:border-emerald-300 hover:shadow-xl hover:shadow-emerald-500/10 transition-all duration-300">
+                  <div className="absolute top-0 right-0 w-24 h-24 bg-emerald-400/10 rounded-bl-full" aria-hidden />
+                  <div className="relative">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-11 h-11 rounded-xl bg-emerald-500/15 flex items-center justify-center group-hover:bg-emerald-500/25 transition-colors">
+                        <Server className="w-5 h-5 text-emerald-600" />
+                      </div>
+                      <h3 className="text-lg font-bold text-slate-900">Backend</h3>
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {['Node.js', 'Express', 'Python', 'REST APIs', 'MongoDB', 'SQL'].map((skill) => (
+                        <span key={skill} className="px-3 py-1.5 rounded-lg bg-white/90 text-slate-700 text-sm font-medium border border-emerald-200/60 shadow-sm hover:border-emerald-400 hover:bg-emerald-50/50 transition-colors">
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
-                <div className="bg-slate-50 p-6 rounded-lg border border-slate-200">
-                  <h3 className="text-lg font-semibold text-slate-900 mb-4 flex items-center gap-2">
-                    <div className="w-2 h-2 bg-slate-600 rounded-full"></div>
-                    Design & Tools
-                  </h3>
-                  <div className="flex flex-wrap gap-3">
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Figma</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Adobe XD</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">UI/UX Design</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Git & GitHub</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Wireframing</span>
-                    <span className="px-4 py-2 bg-white text-slate-700 rounded text-sm font-medium border border-slate-200">Prototyping</span>
+                {/* Design & Tools */}
+                <div className="group relative overflow-hidden rounded-2xl border-2 border-slate-200 bg-gradient-to-b from-violet-50/80 to-white p-6 hover:border-violet-300 hover:shadow-xl hover:shadow-violet-500/10 transition-all duration-300">
+                  <div className="absolute top-0 right-0 w-24 h-24 bg-violet-400/10 rounded-bl-full" aria-hidden />
+                  <div className="relative">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-11 h-11 rounded-xl bg-violet-500/15 flex items-center justify-center group-hover:bg-violet-500/25 transition-colors">
+                        <Palette className="w-5 h-5 text-violet-600" />
+                      </div>
+                      <h3 className="text-lg font-bold text-slate-900">Design & Tools</h3>
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {['Figma', 'Adobe XD', 'UI/UX Design', 'Git & GitHub', 'Wireframing', 'Prototyping'].map((skill) => (
+                        <span key={skill} className="px-3 py-1.5 rounded-lg bg-white/90 text-slate-700 text-sm font-medium border border-violet-200/60 shadow-sm hover:border-violet-400 hover:bg-violet-50/50 transition-colors">
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>
