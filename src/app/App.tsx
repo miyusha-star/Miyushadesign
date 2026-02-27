@@ -92,73 +92,82 @@ export default function App() {
           <div className="p-8 md:p-10">
             {/* About Me */}
             <section className="mb-10">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="bg-slate-800 p-3 rounded-lg">
-                  <Code className="w-6 h-6 text-white" />
+              <div className="flex items-center gap-3 mb-6">
+                <div className="bg-gradient-to-br from-slate-800 to-slate-700 p-3 rounded-xl shadow-lg">
+                  <Code className="w-6 h-6 text-emerald-300" />
                 </div>
-                <h2 className="text-2xl font-semibold text-slate-900">About Me</h2>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 tracking-tight">About Me</h2>
+                  <p className="text-slate-500 text-sm mt-0.5">Passion, craft, and impact</p>
+                </div>
               </div>
-              <div className="bg-slate-50 p-6 rounded-lg border border-slate-200">
-                <p className="text-slate-700 leading-relaxed mb-4">
-                  I am a passionate web developer and UI/UX designer with experience in both frontend and backend development.
-                  I build complete websites from concept to deployment, focusing on clean design, usability, and performance.
-                </p>
-                <p className="text-slate-700 leading-relaxed">
-                  I enjoy turning ideas into real digital products and creating interfaces that are simple, modern, and user-focused.
-                  My goal is to design and develop websites that are both visually attractive and technically strong.
-                </p>
+              <div className="relative overflow-hidden rounded-2xl border-2 border-slate-200 bg-gradient-to-br from-slate-50 via-white to-slate-50/80 p-6 md:p-8">
+                <div className="absolute top-0 right-0 w-40 h-40 bg-emerald-400/5 rounded-bl-full" aria-hidden />
+                <div className="relative">
+                  <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                    I am a passionate web developer and UI/UX designer with experience in both frontend and backend development.
+                    I build complete websites from concept to deployment, focusing on clean design, usability, and performance.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed text-base md:text-lg">
+                    I enjoy turning ideas into real digital products and creating interfaces that are simple, modern, and user-focused.
+                    My goal is to design and develop websites that are both visually attractive and technically strong.
+                  </p>
+                </div>
               </div>
             </section>
 
             {/* What I Do - Featured Skills */}
             <section className="mb-10">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="bg-slate-800 p-3 rounded-lg">
-                  <Layout className="w-6 h-6 text-white" />
+              <div className="flex items-center gap-3 mb-6">
+                <div className="bg-gradient-to-br from-slate-800 to-slate-700 p-3 rounded-xl shadow-lg">
+                  <Layout className="w-6 h-6 text-sky-300" />
                 </div>
-                <h2 className="text-2xl font-semibold text-slate-900">What I Do</h2>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 tracking-tight">What I Do</h2>
+                  <p className="text-slate-500 text-sm mt-0.5">End-to-end design and development</p>
+                </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="bg-white p-6 rounded-lg border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow transition-all">
-                  <div className="bg-slate-100 p-3 rounded-lg w-fit mb-4">
-                    <Globe className="w-8 h-8 text-slate-700" />
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div className="group p-6 rounded-2xl border-2 border-slate-200 bg-gradient-to-br from-white to-slate-50/50 hover:border-blue-400 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300">
+                  <div className="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center mb-4 group-hover:bg-blue-500/20 transition-colors">
+                    <Globe className="w-6 h-6 text-blue-600" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-900 mb-3">Frontend Development</h3>
-                  <p className="text-slate-600 leading-relaxed">
+                  <h3 className="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-700 transition-colors">Frontend Development</h3>
+                  <p className="text-slate-600 leading-relaxed text-sm">
                     Build responsive and interactive user interfaces using modern web technologies.
                     Transform designs into pixel-perfect, accessible web applications.
                   </p>
                 </div>
 
-                <div className="bg-white p-6 rounded-lg border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow transition-all">
-                  <div className="bg-slate-100 p-3 rounded-lg w-fit mb-4">
-                    <Server className="w-8 h-8 text-slate-700" />
+                <div className="group p-6 rounded-2xl border-2 border-slate-200 bg-gradient-to-br from-white to-slate-50/50 hover:border-emerald-400 hover:shadow-xl hover:shadow-emerald-500/10 transition-all duration-300">
+                  <div className="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center mb-4 group-hover:bg-emerald-500/20 transition-colors">
+                    <Server className="w-6 h-6 text-emerald-600" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-900 mb-3">Backend Development</h3>
-                  <p className="text-slate-600 leading-relaxed">
+                  <h3 className="text-xl font-bold text-slate-900 mb-2 group-hover:text-emerald-700 transition-colors">Backend Development</h3>
+                  <p className="text-slate-600 leading-relaxed text-sm">
                     Create server-side applications, APIs, and databases.
                     Handle authentication, data management, and business logic efficiently.
                   </p>
                 </div>
 
-                <div className="bg-white p-6 rounded-lg border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow transition-all">
-                  <div className="bg-slate-100 p-3 rounded-lg w-fit mb-4">
-                    <Palette className="w-8 h-8 text-slate-700" />
+                <div className="group p-6 rounded-2xl border-2 border-slate-200 bg-gradient-to-br from-white to-slate-50/50 hover:border-violet-400 hover:shadow-xl hover:shadow-violet-500/10 transition-all duration-300">
+                  <div className="w-12 h-12 rounded-xl bg-violet-500/10 flex items-center justify-center mb-4 group-hover:bg-violet-500/20 transition-colors">
+                    <Palette className="w-6 h-6 text-violet-600" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-900 mb-3">UI/UX Design</h3>
-                  <p className="text-slate-600 leading-relaxed">
+                  <h3 className="text-xl font-bold text-slate-900 mb-2 group-hover:text-violet-700 transition-colors">UI/UX Design</h3>
+                  <p className="text-slate-600 leading-relaxed text-sm">
                     Design user-friendly interfaces, wireframes, and prototypes.
                     Focus on usability, clarity, and modern visual design.
                   </p>
                 </div>
 
-                <div className="bg-white p-6 rounded-lg border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow transition-all">
-                  <div className="bg-slate-100 p-3 rounded-lg w-fit mb-4">
-                    <Briefcase className="w-8 h-8 text-slate-700" />
+                <div className="group p-6 rounded-2xl border-2 border-slate-200 bg-gradient-to-br from-white to-slate-50/50 hover:border-amber-400 hover:shadow-xl hover:shadow-amber-500/10 transition-all duration-300">
+                  <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-4 group-hover:bg-amber-500/20 transition-colors">
+                    <Briefcase className="w-6 h-6 text-amber-600" />
                   </div>
-                  <h3 className="text-xl font-semibold text-slate-900 mb-3">Full Website Creation</h3>
-                  <p className="text-slate-600 leading-relaxed">
+                  <h3 className="text-xl font-bold text-slate-900 mb-2 group-hover:text-amber-700 transition-colors">Full Website Creation</h3>
+                  <p className="text-slate-600 leading-relaxed text-sm">
                     Develop complete websites from idea to deployment.
                     Deliver professional and functional websites tailored to client needs.
                   </p>
@@ -168,11 +177,14 @@ export default function App() {
 
             {/* Professional Experience */}
             <section className="mb-10">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="bg-slate-800 p-3 rounded-lg">
-                  <Briefcase className="w-6 h-6 text-white" />
+              <div className="flex items-center gap-3 mb-6">
+                <div className="bg-gradient-to-br from-slate-800 to-slate-700 p-3 rounded-xl shadow-lg">
+                  <Briefcase className="w-6 h-6 text-amber-300" />
                 </div>
-                <h2 className="text-2xl font-semibold text-slate-900">Professional Experience</h2>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Professional Experience</h2>
+                  <p className="text-slate-500 text-sm mt-0.5">Where I’ve contributed</p>
+                </div>
               </div>
 
               {/* VFitter University */}
@@ -301,11 +313,14 @@ export default function App() {
 
             {/* Projects */}
             <section className="mb-10">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="bg-slate-800 p-3 rounded-lg">
-                  <FolderOpen className="w-6 h-6 text-white" />
+              <div className="flex items-center gap-3 mb-6">
+                <div className="bg-gradient-to-br from-slate-800 to-slate-700 p-3 rounded-xl shadow-lg">
+                  <FolderOpen className="w-6 h-6 text-rose-300" />
                 </div>
-                <h2 className="text-2xl font-semibold text-slate-900">Projects</h2>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Projects</h2>
+                  <p className="text-slate-500 text-sm mt-0.5">Selected work</p>
+                </div>
               </div>
 
               <div className="bg-slate-50 border border-slate-200 rounded-lg overflow-hidden hover:border-slate-300 transition-colors">
