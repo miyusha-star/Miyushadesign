@@ -8,6 +8,8 @@ const meetMiyuImage = '/assets/meet-miyu.png';
 const vfitterLogo = '/assets/vfitter-logo.png';
 const artaImage = '/assets/arta-logo.png';
 const crystalEdgeImage = '/assets/crystal-edge-glass.jpg';
+const miyushaLogo = '/assets/miyusha-logo.png';
+const miyushaMdIcon = '/assets/miyusha-md-icon.png';
 import { useEffect } from 'react';
 
 export default function App() {
@@ -37,9 +39,17 @@ export default function App() {
                   {/* Name and Title */}
                   <div className="flex-1 text-center md:text-left">
                     <div className="mb-4">
-                      <h1 className="text-4xl font-semibold mb-1 tracking-tight">Miyusha Design</h1>
+                      <div className="flex items-center justify-center md:justify-start gap-3 mb-1">
+                        <img
+                          src={miyushaMdIcon}
+                          alt=""
+                          aria-hidden="true"
+                          className="h-8 w-8 md:h-9 md:w-9 object-contain flex-shrink-0 rounded-sm"
+                        />
+                        <h1 className="text-4xl font-semibold tracking-tight">Miyusha Design</h1>
+                      </div>
                       <p className="text-sm text-slate-400 tracking-wide mb-2">Miyuweb.com</p>
-                      <div className="h-0.5 bg-slate-600 w-24 rounded-full"></div>
+                      <div className="h-0.5 bg-slate-600 w-24 rounded-full mx-auto md:mx-0"></div>
                     </div>
                     <p className="text-xl text-slate-200 mb-4 font-medium">Full-Stack Web Developer & UI/UX Designer</p>
                     <p className="text-slate-300 text-base max-w-2xl leading-relaxed">
@@ -585,6 +595,28 @@ export default function App() {
                 </div>
               </div>
             </section>
+
+            {/* Footer brand */}
+            <footer className="mt-4 pt-10 pb-2 border-t border-slate-200">
+              <div className="flex flex-col items-center text-center gap-5">
+                <a
+                  href="https://miyushadesign.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block transition-opacity hover:opacity-90"
+                  aria-label="Miyusha Design"
+                >
+                  <img
+                    src={miyushaLogo}
+                    alt="Miyusha Design"
+                    className="w-[136px] h-auto object-contain rounded-lg"
+                  />
+                </a>
+                <p className="text-xs text-slate-400 tracking-wide">
+                  © {new Date().getFullYear()} Miyusha Design. All rights reserved.
+                </p>
+              </div>
+            </footer>
           </div>
         </div>
       </div>
