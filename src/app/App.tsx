@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, GraduationCap, Award, Code, Palette, Globe, Server, Layout, Users, FolderOpen, Sparkles, Lightbulb, ExternalLink } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, Award, Code, Palette, Globe, Server, Layout, Users, FolderOpen, Sparkles, Lightbulb, ExternalLink } from 'lucide-react';
 
 // Images from public/assets/
 const profileImage = '/assets/profile.png';
@@ -453,29 +453,6 @@ export default function App() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </section>
-
-            {/* Education */}
-            <section className="mb-10">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="bg-slate-800 p-3 rounded-lg">
-                  <GraduationCap className="w-6 h-6 text-white" />
-                </div>
-                <h2 className="text-2xl font-semibold text-slate-900">Education</h2>
-              </div>
-
-              <div className="bg-slate-50 border border-slate-200 p-6 rounded-lg hover:border-slate-300 transition-colors">
-                <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-3">
-                  <div>
-                    <h3 className="text-xl font-semibold text-slate-900 mb-1">Bachelor of Computer Engineering</h3>
-                    <p className="text-slate-700 text-base font-medium">University of Toronto (UFT)</p>
-                  </div>
-                  <span className="text-slate-600 mt-2 md:mt-0 bg-slate-200 px-4 py-2 rounded text-sm font-medium">In Progress</span>
-                </div>
-                <p className="text-slate-600">
-                  Studying computer engineering with a focus on software development, web technologies, and system design.
-                </p>
               </div>
             </section>
 
