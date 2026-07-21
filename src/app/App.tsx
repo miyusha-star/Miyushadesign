@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, GraduationCap, Award, Code, Palette, Globe, Server, Layout, Users, FolderOpen, Sparkles, Lightbulb } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Github, Briefcase, GraduationCap, Award, Code, Palette, Globe, Server, Layout, Users, FolderOpen, Sparkles, Lightbulb, ExternalLink } from 'lucide-react';
 
 // Images from public/assets/
 const profileImage = '/assets/profile.png';
@@ -7,6 +7,7 @@ const projectImage2 = '/assets/project.png';
 const meetMiyuImage = '/assets/meet-miyu.png';
 const vfitterLogo = '/assets/vfitter-logo.png';
 const artaImage = '/assets/arta-logo.png';
+const crystalEdgeImage = '/assets/crystal-edge-glass.jpg';
 import { useEffect } from 'react';
 
 export default function App() {
@@ -339,51 +340,117 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="bg-slate-50 border border-slate-200 rounded-lg overflow-hidden hover:border-slate-300 transition-colors">
-                <div className="grid grid-cols-2 gap-0 h-56 bg-slate-200">
-                  <div className="overflow-hidden flex items-center justify-center">
-                    <img 
-                      src={meetMiyuImage}
-                      alt="Meet Miyu Project"
-                      className="w-full h-full object-cover object-center hover:opacity-95 transition-opacity duration-300"
+              <div className="space-y-6">
+                {/* Crystal Edge Glass */}
+                <div className="group bg-slate-50 border border-slate-200 rounded-lg overflow-hidden hover:border-slate-300 transition-colors">
+                  <div className="relative h-56 md:h-64 bg-slate-200 overflow-hidden">
+                    <img
+                      src={crystalEdgeImage}
+                      alt="Crystal Edge Glass — premium glass installation website"
+                      className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/55 via-slate-900/10 to-transparent" />
+                    <div className="absolute bottom-4 left-4 right-4">
+                      <p className="font-semibold text-white text-lg tracking-tight drop-shadow-sm">Crystal Edge Glass</p>
+                      <p className="text-white/80 text-sm">Premium Glass & Shower Installation</p>
+                    </div>
                   </div>
-                  <div className="overflow-hidden flex items-center justify-center">
-                    <img 
-                      src={projectImage2}
-                      alt="Web Development"
-                      className="w-full h-full object-cover object-center hover:opacity-95 transition-opacity duration-300"
-                    />
+                  <div className="p-5 md:p-6">
+                    <div className="mb-3">
+                      <h3 className="text-lg font-semibold text-slate-900 mb-1">Crystal Edge Glass</h3>
+                      <p className="text-slate-600 text-sm">Business Website · Toronto & GTA</p>
+                    </div>
+                    <p className="text-slate-600 text-sm leading-relaxed mb-4">
+                      Premium multi-page website for a Toronto glass & shower installation company —
+                      custom UI, smooth motion, and a conversion-focused experience for residential and commercial clients.
+                    </p>
+                    <ul className="space-y-2 text-slate-600 mb-5">
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Designed a refined glass-inspired visual system with Cormorant Garamond & Outfit</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Built Home, Services, About, and Contact pages with React Router</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Added Framer Motion reveals, page transitions, and mobile-first responsive layouts</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Focused on clear CTAs and free-estimate conversion paths</span>
+                      </li>
+                    </ul>
+                    <div className="flex flex-wrap gap-2 mb-5">
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">React</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">TypeScript</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Vite</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Tailwind CSS</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Framer Motion</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">React Router</span>
+                    </div>
+                    <div className="flex flex-wrap gap-3">
+                      <a
+                        href="https://www.crystaledgeglass.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-slate-800"
+                      >
+                        View Live Website
+                        <ExternalLink className="w-4 h-4" />
+                      </a>
+                    </div>
                   </div>
                 </div>
-                <div className="p-5">
-                  <div className="mb-3">
-                    <h3 className="text-lg font-semibold text-slate-900 mb-1">Personal Portfolio Website</h3>
-                    <p className="text-slate-600 text-sm">Full-Stack Web Application</p>
+
+                {/* Personal Portfolio Website */}
+                <div className="bg-slate-50 border border-slate-200 rounded-lg overflow-hidden hover:border-slate-300 transition-colors">
+                  <div className="grid grid-cols-2 gap-0 h-56 bg-slate-200">
+                    <div className="overflow-hidden flex items-center justify-center">
+                      <img
+                        src={meetMiyuImage}
+                        alt="Meet Miyu Project"
+                        className="w-full h-full object-cover object-center hover:opacity-95 transition-opacity duration-300"
+                      />
+                    </div>
+                    <div className="overflow-hidden flex items-center justify-center">
+                      <img
+                        src={projectImage2}
+                        alt="Web Development"
+                        className="w-full h-full object-cover object-center hover:opacity-95 transition-opacity duration-300"
+                      />
+                    </div>
                   </div>
-                  <ul className="space-y-2 text-slate-600 mb-4">
-                    <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
-                      <span>Designed complete UI/UX system in Figma</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
-                      <span>Built responsive frontend using React & Tailwind CSS</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
-                      <span>Developed backend APIs with Node.js</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
-                      <span>Deployed production-ready website</span>
-                    </li>
-                  </ul>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">React</span>
-                    <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Tailwind CSS</span>
-                    <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Node.js</span>
-                    <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Figma</span>
+                  <div className="p-5">
+                    <div className="mb-3">
+                      <h3 className="text-lg font-semibold text-slate-900 mb-1">Personal Portfolio Website</h3>
+                      <p className="text-slate-600 text-sm">Full-Stack Web Application</p>
+                    </div>
+                    <ul className="space-y-2 text-slate-600 mb-4">
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Designed complete UI/UX system in Figma</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Built responsive frontend using React & Tailwind CSS</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Developed backend APIs with Node.js</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <div className="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <span>Deployed production-ready website</span>
+                      </li>
+                    </ul>
+                    <div className="flex flex-wrap gap-2">
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">React</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Tailwind CSS</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Node.js</span>
+                      <span className="px-3 py-1.5 bg-slate-200 text-slate-700 rounded text-sm font-medium">Figma</span>
+                    </div>
                   </div>
                 </div>
               </div>
