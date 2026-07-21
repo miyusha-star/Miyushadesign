@@ -76,12 +76,28 @@ export default function App() {
               </div>
 
               {/* Hero Image - Right Side */}
-              <div className="hidden lg:block flex-shrink-0 w-80">
-                <img 
+              <div className="hidden lg:block flex-shrink-0 w-80 relative group">
+                {/* Decorative glow behind the hero */}
+                <div
+                  aria-hidden
+                  className="absolute -inset-4 rounded-2xl bg-gradient-to-br from-emerald-400/20 via-sky-400/15 to-violet-400/20 blur-2xl opacity-70 transition-opacity duration-500 group-hover:opacity-100"
+                />
+                <div
+                  aria-hidden
+                  className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-emerald-400/20 via-sky-400/20 to-violet-400/20 opacity-0 blur-sm transition-opacity duration-500 group-hover:opacity-100"
+                />
+
+                <img
                   src={heroImage}
                   alt="Modern Website Design"
-                  className="w-full h-full object-cover rounded-lg border border-slate-700 shadow-lg"
+                  className="relative z-10 w-full h-full object-cover rounded-2xl border border-slate-700 shadow-lg transition-transform duration-500 group-hover:scale-[1.02] group-hover:-rotate-[1deg]"
                 />
+
+                {/* Tiny label overlay */}
+                <div className="absolute bottom-5 left-5 z-20 inline-flex items-center gap-2 rounded-xl border border-slate-700/50 bg-slate-900/60 px-3 py-2 text-xs font-medium text-white shadow-lg backdrop-blur">
+                  <Sparkles className="w-4 h-4 text-amber-300" />
+                  <span>Design. Build. Ship.</span>
+                </div>
               </div>
             </div>
           </div>
